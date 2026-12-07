@@ -1,5 +1,10 @@
 @font-face {
-    font-family: Impact;
+    font-family: "Impact";
+    src:
+            url("../fonts/ImpactLTStd.woff2") format("woff2");
+
+    font-family: "Montserrat";
+    src: url("../fonts/Montserrat-Regular.woff2") format("woff2");
 }
 
 :root {
@@ -20,6 +25,7 @@
 * {
     margin: 0;
     padding: 0;
+    font-family: Montserrat, sans-serif;
 }
 
 .header {
@@ -35,7 +41,7 @@
 }
 
 .header-titel {
-    flex: 1;
+    font-family: Montserrat, sans-serif;
 }
 
 .hauptnav {
@@ -69,23 +75,23 @@
 }
 
 .header-button {
-    flex: 1;
     display: flex;
     justify-content: flex-end;
 }
 
 .frontpic {
-    background-image: url("/assets/bialetti-frontpage.jpg");
+    background-image: url("/assets/bialetti-frontpage.webp");
     height: 900px;
     background-size: cover;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 
     h1 {
         color: var(--color-secondary);
-        font-size: 50px;
+        font-size: 300px;
+        font-family: Impact, sans-serif;
     }
 }
 
@@ -112,10 +118,6 @@
     object-fit: cover;
 }
 
-.info-text {
-    flex: 1;
-}
-
 .info-text h2 {
     font-size: 16px;
     font-weight: normal;
@@ -127,7 +129,6 @@
     line-height: 1.4;
 }
 
-/* Jeder zweite Baustein wird umgedreht */
 .info-article:nth-child(even) {
     flex-direction: row-reverse;
 }
